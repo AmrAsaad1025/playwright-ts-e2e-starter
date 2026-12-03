@@ -1,5 +1,9 @@
 # playwright-ts-e2e-starter
 
+[![E2E](https://github.com/AmrAsaad1025/playwright-ts-e2e-starter/actions/workflows/e2e.yml/badge.svg)](https://github.com/AmrAsaad1025/playwright-ts-e2e-starter/actions/workflows/e2e.yml)
+
+**[Live test report](https://amrasaad1025.github.io/playwright-ts-e2e-starter/)** (Playwright HTML report, republished after every push to main)
+
 A small Playwright + TypeScript E2E starter: Page Object Model, custom fixtures, UI and API tests, and a GitHub Actions run with the HTML report as an artifact.
 
 Tests run against public practice targets ([saucedemo.com](https://www.saucedemo.com) for UI, [jsonplaceholder](https://jsonplaceholder.typicode.com) for API), so there is nothing private in here.
